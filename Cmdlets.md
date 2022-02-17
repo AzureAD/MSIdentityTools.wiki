@@ -2,26 +2,26 @@
 
 | Command | Synopsys |
 | --- | --- |
-| [Confirm-MSIDJwtTokenSignature](./Confirm-MSIDJwtTokenSignature) | Validate the digital signature for JSON Web Token. |
-| [ConvertFrom-MSIDAadcAadConnectorSpaceDn](./ConvertFrom-MSIDAadcAadConnectorSpaceDn) | Convert Azure AD connector space object Distinguished Name (DN) in AAD Connect |
-| [ConvertFrom-MSIDAadcSourceAnchor](./ConvertFrom-MSIDAadcSourceAnchor) | Convert Azure AD Connect metaverse object sourceAnchor or Azure AD ImmutableId to sourceGuid. |
-| [ConvertFrom-MSIDJwtToken](./ConvertFrom-MSIDJwtToken) | Convert Msft Identity token structure to PowerShell object. |
-| [Expand-MSIDJwtTokenPayload](./Expand-MSIDJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
-| [Get-MSIDAuthorityUri](./Get-MSIDAuthorityUri) | Build Microsoft Identity Provider Authority URI |
-| [Get-MSIDAzureIpRange](./Get-MSIDAzureIpRange) | Get list of IP ranges for Azure |
-| [Get-MSIDCrossTenantAccessActivity](./Get-MSIDCrossTenantAccessActivity) | Gets cross tenant user sign-in activity |
-| [Get-MSIDMsftIdentityAssociation](./Get-MSIDMsftIdentityAssociation) | Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps) |
-| [Get-MSIDO365Endpoints](./Get-MSIDO365Endpoints) | Get list of URLs and IP ranges for O365 |
-| [Get-MSIDOpenIdProviderConfiguration](./Get-MSIDOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
-| [Get-MSIDSamlFederationMetadata](./Get-MSIDSamlFederationMetadata) | Parse Federation Metadata |
-| [Get-MSIDUnmanagedExternalUsers](./Get-MSIDUnmanagedExternalUsers) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
-| [Invoke-MSIDAzureAdSamlRequest](./Invoke-MSIDAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
-| [New-MSIDClientSecret](./New-MSIDClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
-| [New-MSIDSamlRequest](./New-MSIDSamlRequest) | Create New Saml Request. |
-| [New-MSIDTemporaryUserPassword](./New-MSIDTemporaryUserPassword) | Generate Random password for user in Azure AD. |
-| [Resolve-MSIDAzureIpAddress](./Resolve-MSIDAzureIpAddress) | Lookup Azure IP address for Azure Cloud, Region, and Service Tag. |
-| [Resolve-MSIDTenant](./Resolve-MSIDTenant) | Resolve TenantId or DomainName to an Azure AD Tenant |
-| [Show-MSIDJwtToken](./Show-MSIDJwtToken) | Show Json Web Token (JWT) decoded in Web Browser. |
-| [Show-MSIDSamlSecurityToken](./Show-MSIDSamlSecurityToken) | Show Saml Security Token decoded in Web Browser. |
-| [Test-MSIDAzureAdDeviceRegConnectivity](./Test-MSIDAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
+| [Confirm-MsIdJwtTokenSignature](./Confirm-MsIdJwtTokenSignature) | Validate the digital signature for JSON Web Token. |
+| [ConvertFrom-MsIdAadcAadConnectorSpaceDn](./ConvertFrom-MsIdAadcAadConnectorSpaceDn) | Convert Azure AD connector space object Distinguished Name (DN) in AAD Connect |
+| [ConvertFrom-MsIdAadcSourceAnchor](./ConvertFrom-MsIdAadcSourceAnchor) | Convert Azure AD Connect metaverse object sourceAnchor or Azure AD ImmutableId to sourceGuid. |
+| [ConvertFrom-MsIdJwtToken](./ConvertFrom-MsIdJwtToken) | Convert Msft Identity token structure to PowerShell object. |
+| [Expand-MsIdJwtTokenPayload](./Expand-MsIdJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
+| [Get-MsIdAuthorityUri](./Get-MsIdAuthorityUri) | Build Microsoft Identity Provider Authority URI |
+| [Get-MsIdAzureIpRange](./Get-MsIdAzureIpRange) | Get list of IP ranges for Azure |
+| [Get-MsIdCrossTenantAccessActivity](./Get-MsIdCrossTenantAccessActivity) | Gets cross tenant user sign-in activity |
+| [Get-MsIdMsftIdentityAssociation](./Get-MsIdMsftIdentityAssociation) | Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps) |
+| [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
+| [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
+| [Get-MsIdSamlFederationMetadata](./Get-MsIdSamlFederationMetadata) | Parse Federation Metadata |
+| [Get-MsIdUnmanagedExternalUsers](./Get-MsIdUnmanagedExternalUsers) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
+| [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
+| [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
+| [New-MsIdSamlRequest](./New-MsIdSamlRequest) | Create New Saml Request. |
+| [New-MsIdTemporaryUserPassword](./New-MsIdTemporaryUserPassword) | Generate Random password for user in Azure AD. |
+| [Resolve-MsIdAzureIpAddress](./Resolve-MsIdAzureIpAddress) | Lookup Azure IP address for Azure Cloud, Region, and Service Tag. |
+| [Resolve-MsIdTenant](./Resolve-MsIdTenant) | Resolve TenantId or DomainName to an Azure AD Tenant |
+| [Show-MsIdJwtToken](./Show-MsIdJwtToken) | Show Json Web Token (JWT) decoded in Web Browser. |
+| [Show-MsIdSamlSecurityToken](./Show-MsIdSamlSecurityToken) | Show Saml Security Token decoded in Web Browser. |
+| [Test-MsIdAzureAdDeviceRegConnectivity](./Test-MsIdAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
 
