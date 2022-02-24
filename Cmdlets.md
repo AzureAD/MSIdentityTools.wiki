@@ -14,7 +14,7 @@
 | [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
 | [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
 | [Get-MsIdSamlFederationMetadata](./Get-MsIdSamlFederationMetadata) | Parse Federation Metadata |
-| [Get-MsIdUnmanagedExternalUsers](./Get-MsIdUnmanagedExternalUsers) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
+| [Get-MsIdUnmanagedExternalUser](./Get-MsIdUnmanagedExternalUser) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
 | [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
 | [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
 | [New-MsIdSamlRequest](./New-MsIdSamlRequest) | Create New Saml Request. |
