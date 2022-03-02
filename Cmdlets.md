@@ -19,9 +19,10 @@
 | [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
 | [New-MsIdSamlRequest](./New-MsIdSamlRequest) | Create New Saml Request. |
 | [New-MsIdTemporaryUserPassword](./New-MsIdTemporaryUserPassword) | Generate Random password for user in Azure AD. |
+| [Reset-MsIdExternalUser](./Reset-MsIdExternalUser) | Resets the redemption state of an external user. |
 | [Resolve-MsIdAzureIpAddress](./Resolve-MsIdAzureIpAddress) | Lookup Azure IP address for Azure Cloud, Region, and Service Tag. |
 | [Resolve-MsIdTenant](./Resolve-MsIdTenant) | Resolve TenantId or DomainName to an Azure AD Tenant |
 | [Show-MsIdJwtToken](./Show-MsIdJwtToken) | Show Json Web Token (JWT) decoded in Web Browser. |
-| [Show-MsIdSamlSecurityToken](./Show-MsIdSamlSecurityToken) | Show Saml Security Token decoded in Web Browser. |
+| [Show-MsIdSamlToken](./Show-MsIdSamlToken) | Show Saml Security Token decoded in Web Browser. |
 | [Test-MsIdAzureAdDeviceRegConnectivity](./Test-MsIdAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
 
