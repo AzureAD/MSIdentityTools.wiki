@@ -7,7 +7,7 @@ Invoke Saml Request on Azure AD.
 ## Syntax
 
 ```powershell
-Invoke-MsIdAzureAdSamlRequest [-Tokens] <Object[]> [-TenantId <string>] [<CommonParameters>]
+Invoke-MsIdAzureAdSamlRequest [-SamlRequest] <Object[]> [-TenantId <string>] [<CommonParameters>]
 ```
 
 ## Examples
@@ -22,7 +22,7 @@ Create new Saml Request for Claims X-Ray and Invoke on Azure AD.
 
 ## Parameters
 
-### -Tokens
+### -SamlRequest
 
   SAML Request
 

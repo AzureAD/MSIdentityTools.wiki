@@ -138,11 +138,7 @@ System.String
 ## Outputs
 
 ```
-System.Xml.XmlDocument
-```
-
-```
-System.String
+SamlMessage : System.Xml.XmlDocument, System.String
 ```
 
 

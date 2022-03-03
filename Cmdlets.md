@@ -6,6 +6,7 @@
 | [ConvertFrom-MsIdAadcAadConnectorSpaceDn](./ConvertFrom-MsIdAadcAadConnectorSpaceDn) | Convert Azure AD connector space object Distinguished Name (DN) in AAD Connect |
 | [ConvertFrom-MsIdAadcSourceAnchor](./ConvertFrom-MsIdAadcSourceAnchor) | Convert Azure AD Connect metaverse object sourceAnchor or Azure AD ImmutableId to sourceGuid. |
 | [ConvertFrom-MsIdJwtToken](./ConvertFrom-MsIdJwtToken) | Convert Msft Identity token structure to PowerShell object. |
+| [ConvertFrom-MsIdSamlMessage](./ConvertFrom-MsIdSamlMessage) | Convert SAML Message structure to PowerShell object. |
 | [Expand-MsIdJwtTokenPayload](./Expand-MsIdJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
 | [Get-MsIdAuthorityUri](./Get-MsIdAuthorityUri) | Build Microsoft Identity Provider Authority URI |
 | [Get-MsIdAzureIpRange](./Get-MsIdAzureIpRange) | Get list of IP ranges for Azure |
