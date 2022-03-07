@@ -15,6 +15,7 @@
 | [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
 | [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
 | [Get-MsIdSamlFederationMetadata](./Get-MsIdSamlFederationMetadata) | Parse Federation Metadata |
+| [Get-MsIdSigningKeyThumbprint](./Get-MsIdSigningKeyThumbprint) | Get signing keys used by Azure AD. |
 | [Get-MsIdUnmanagedExternalUser](./Get-MsIdUnmanagedExternalUser) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
 | [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
 | [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
@@ -26,4 +27,6 @@
 | [Show-MsIdJwtToken](./Show-MsIdJwtToken) | Show Json Web Token (JWT) decoded in Web Browser. |
 | [Show-MsIdSamlToken](./Show-MsIdSamlToken) | Show Saml Security Token decoded in Web Browser. |
 | [Test-MsIdAzureAdDeviceRegConnectivity](./Test-MsIdAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
+| [Update-MsIdApplicationSigningKeyThumbprint](./Update-MsIdApplicationSigningKeyThumbprint) | Update a Service Princpal's preferredTokenSigningKeyThumbprint to the specified certificate thumbprint
+For more information on Microsoft Identity platorm signing key rollover see https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-signing-key-rollover |
 
