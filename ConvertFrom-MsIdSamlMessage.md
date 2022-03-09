@@ -16,7 +16,6 @@ ConvertFrom-MsIdSamlMessage [-InputObject] <string[]> [<CommonParameters>]
 
 ```powershell
 ConvertFrom-MsIdSamlMessage 'Base64String'
-Convert Saml Message to XML object.
 ```
 
 ## Parameters

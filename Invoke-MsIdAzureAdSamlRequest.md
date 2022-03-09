@@ -16,8 +16,7 @@ Invoke-MsIdAzureAdSamlRequest [-SamlRequest] <Object[]> [-TenantId <string>] [<C
 
 ```powershell
 $samlRequest = New-MsIdSamlRequest -Issuer 'urn:microsoft:adfs:claimsxray'
-PS C:\>Invoke-MsIdAzureAdSamlRequest $samlRequest.OuterXml
-Create new Saml Request for Claims X-Ray and Invoke on Azure AD.
+PS > Invoke-MsIdAzureAdSamlRequest $samlRequest.OuterXml
 ```
 
 ## Parameters

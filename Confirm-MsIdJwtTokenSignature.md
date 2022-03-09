@@ -16,14 +16,12 @@ Confirm-MsIdJwtTokenSignature [-Tokens] <string[]> [<CommonParameters>]
 
 ```powershell
 Confirm-MsIdJwtTokenSignature $OpenIdConnectToken
-Validate the OpenId token was signed by token issuer based on the OIDC Provider Configuration for token issuer.
 ```
 
 ### Example 2
 
 ```powershell
 Confirm-MsIdJwtTokenSignature $AccessToken
-Validate the access token was signed by token issuer based on the OIDC Provider Configuration for token issuer.
 ```
 
 ## Parameters

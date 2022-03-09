@@ -27,6 +27,5 @@
 | [Show-MsIdJwtToken](./Show-MsIdJwtToken) | Show Json Web Token (JWT) decoded in Web Browser. |
 | [Show-MsIdSamlToken](./Show-MsIdSamlToken) | Show Saml Security Token decoded in Web Browser. |
 | [Test-MsIdAzureAdDeviceRegConnectivity](./Test-MsIdAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
-| [Update-MsIdApplicationSigningKeyThumbprint](./Update-MsIdApplicationSigningKeyThumbprint) | Update a Service Princpal's preferredTokenSigningKeyThumbprint to the specified certificate thumbprint
-For more information on Microsoft Identity platorm signing key rollover see https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-signing-key-rollover |
+| [Update-MsIdApplicationSigningKeyThumbprint](./Update-MsIdApplicationSigningKeyThumbprint) | Update a Service Princpal's preferredTokenSigningKeyThumbprint to the specified certificate thumbprint |
 

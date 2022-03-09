@@ -16,7 +16,6 @@ New-MsIdTemporaryUserPassword [<CommonParameters>]
 
 ```powershell
 New-MsIdTemporaryUserPassword
-Generates a new password.
 ```
 
 ## Outputs

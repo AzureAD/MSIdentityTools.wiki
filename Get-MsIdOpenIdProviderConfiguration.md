@@ -15,22 +15,19 @@ Get-MsIdOpenIdProviderConfiguration [-Issuer] <uri> [-Keys] [<CommonParameters>]
 ### Example 1
 
 ```powershell
-Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com | Get-OpenIdProviderConfiguration
-Get OpenId Provider Configuration for a specific Microsoft organizational tenant (Azure AD).
+Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com | Get-MsIdOpenIdProviderConfiguration
 ```
 
 ### Example 2
 
 ```powershell
-Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com | Get-OpenIdProviderConfiguration -Keys
-Get public keys for OpenId Provider for a specific Microsoft organizational tenant (Azure AD).
+Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com | Get-MsIdOpenIdProviderConfiguration -Keys
 ```
 
 ### Example 3
 
 ```powershell
-Get-MsIdAuthorityUri -Msa | Get-OpenIdProviderConfiguration
-Get OpenId Provider Configuration for Microsoft consumer accounts (MSA).
+Get-MsIdAuthorityUri -Msa | Get-MsIdOpenIdProviderConfiguration
 ```
 
 ## Parameters

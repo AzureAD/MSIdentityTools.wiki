@@ -16,7 +16,6 @@ Expand-MsIdJwtTokenPayload [-Tokens] <string[]> [<CommonParameters>]
 
 ```powershell
 $MsalToken.IdToken | Expand-MsIdJwtTokenPayload
-Extract Json Web Token (JWT) payload from JWS structure to PowerShell object.
 ```
 
 ## Parameters

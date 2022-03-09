@@ -16,7 +16,6 @@ Get-MsIdUnmanagedExternalUser [<CommonParameters>]
 
 ```powershell
 Get-MsIdUnmanagedExternalUsers
-Gets a list of all the unmanaged (viral) users in the tenant.
 ```
 
 

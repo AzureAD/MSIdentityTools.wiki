@@ -16,7 +16,6 @@ Show-MsIdJwtToken [-Tokens] <string[]> [<CommonParameters>]
 
 ```powershell
 $MsalToken.IdToken | Show-MsIdJwtToken
-Show OAuth IdToken JWT decoded in Web Browser.
 ```
 
 ## Parameters

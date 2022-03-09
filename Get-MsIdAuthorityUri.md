@@ -36,35 +36,30 @@ Get-MsIdAuthorityUri -Msa [-AppType <string>] [<CommonParameters>]
 
 ```powershell
 Get-MsIdAuthorityUri
-Get common Microsoft authority URI endpoint.
 ```
 
 ### Example 2
 
 ```powershell
 Get-MsIdAuthorityUri -TenantId contoso.com
-Get Microsoft IdP authority URI endpoint for a specific organizational tenant (Azure AD).
 ```
 
 ### Example 3
 
 ```powershell
 Get-MsIdAuthorityUri -AzureAd
-Get Microsoft IdP authority URI endpoint for any organizational account (Azure AD).
 ```
 
 ### Example 4
 
 ```powershell
 Get-MsIdAuthorityUri -Msa
-Get Microsoft IdP authority URI endpoint for any Microsoft consumer account (MSA).
 ```
 
 ### Example 5
 
 ```powershell
 Get-MsIdAuthorityUri -AzureAdB2c -TenantName contoso -Policy B2C_1_SignUp
-Get Microsoft IdP authority URI endpoint for a specific organization B2C tenant (Azure AD B2C) using the B2C_1_SignUp policy.
 ```
 
 ## Parameters

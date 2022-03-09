@@ -16,14 +16,12 @@ ConvertFrom-MsIdJwtToken [-Tokens] <string[]> [<CommonParameters>]
 
 ```powershell
 ConvertFrom-MsIdJwtToken $OpenIdConnectToken
-Convert OAuth Id Token JWS to PowerShell object.
 ```
 
 ### Example 2
 
 ```powershell
 ConvertFrom-MsIdJwtToken $AccessToken
-Convert OAuth Access Token JWS to PowerShell object.
 ```
 
 ## Parameters

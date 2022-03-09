@@ -16,7 +16,6 @@ Get-MsIdMsftIdentityAssociation [-Publisher] <uri> [<CommonParameters>]
 
 ```powershell
 Get-MsIdMsftIdentityAssociation https://contoso.com/
-Get Microsoft Identity Association Configuration for contoso domain.
 ```
 
 ## Parameters

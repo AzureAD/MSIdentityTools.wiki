@@ -24,15 +24,13 @@ Resolve-MsIdAzureIpAddress [-IpAddresses] <ipaddress[]> [<CommonParameters>]
 
 ```powershell
 $IpAddress = Resolve-DnsName login.microsoftonline.com | Where-Object QueryType -eq A | Select-Object -First 1 -ExpandProperty IPAddress
-PS C:\>Resolve-MsIdAzureIpAddress $IpAddress
-Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
+PS > Resolve-MsIdAzureIpAddress $IpAddress
 ```
 
 ### Example 2
 
 ```powershell
 Resolve-MsIdAzureIpAddress graph.microsoft.com
-Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
 ```
 
 ## Parameters

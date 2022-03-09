@@ -3,7 +3,6 @@
 ## Synopsis
 
 Update a Service Princpal's preferredTokenSigningKeyThumbprint to the specified certificate thumbprint
-For more information on Microsoft Identity platorm signing key rollover see https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-signing-key-rollover
 
 ## Syntax
 
@@ -19,21 +18,18 @@ Update-MsIdApplicationSigningKeyThumbprint -ApplicationId <string> [-Tenant <Obj
 
 ```powershell
 Update-MsIdApplicationSigningKeyThumbprint -ApplicationId <ApplicationId> -KeyThumbprint <Thumbprint>
-Update Application's preferred signing key to the specified thumbprint
 ```
 
 ### Example 2
 
 ```powershell
 Update-MsIdApplicationSigningKeyThumbprint -ApplicationId <ApplicationId> -Default
-Update Application's preferred signing key to default value null
 ```
 
 ### Example 3
 
 ```powershell
 Get-MsIdSigningKeyThumbprint -Latest | Update-MsIdApplicationSigningKeyThumbprint -ApplicationId <ApplicationId>
-Get the latest signing key thumbprint and set it as the perferred signing key on the application
 ```
 
 ## Parameters

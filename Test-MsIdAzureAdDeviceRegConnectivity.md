@@ -16,14 +16,12 @@ Test-MsIdAzureAdDeviceRegConnectivity [[-AdfsHostname] <string>] [<CommonParamet
 
 ```powershell
 Test-MsIdAzureAdDeviceRegConnectivity
-Test required hostnames
 ```
 
 ### Example 2
 
 ```powershell
 Test-MsIdAzureAdDeviceRegConnectivity -AdfsHostname 'adfs.contoso.com'
-Test required hostnames and ADFS server
 ```
 
 ## Parameters

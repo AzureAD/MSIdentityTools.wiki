@@ -16,14 +16,12 @@ ConvertFrom-MsIdAadcSourceAnchor [-InputObject] <string> [<CommonParameters>]
 
 ```powershell
 ConvertFrom-MsIdAadcSourceAnchor 'AAAAAAAAAAAAAAAAAAAAAA=='
-Convert Azure AD Connect metaverse object sourceAnchor base64 format to sourceGuid.
 ```
 
 ### Example 2
 
 ```powershell
 ConvertFrom-MsIdAadcSourceAnchor '00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00'
-Convert Azure AD Connect metaverse object sourceAnchor hex format to sourceGuid.
 ```
 
 ## Parameters

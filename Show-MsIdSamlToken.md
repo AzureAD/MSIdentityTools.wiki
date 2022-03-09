@@ -16,7 +16,6 @@ Show-MsIdSamlToken [-Tokens] <string[]> [-SamlEndpoint <string>] [<CommonParamet
 
 ```powershell
 Show-MsIdSamlToken 'Base64String'
-Show Saml Security Token decoded in Web Browser.
 ```
 
 ## Parameters

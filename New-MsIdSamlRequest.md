@@ -16,7 +16,6 @@ New-MsIdSamlRequest [-Issuer] <string> [[-AssertionConsumerServiceURL] <string>]
 
 ```powershell
 New-MsIdSamlRequest -Issuer 'urn:microsoft:adfs:claimsxray'
-Create New Saml Request for Claims X-Ray.
 ```
 
 ## Parameters

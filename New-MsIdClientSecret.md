@@ -16,14 +16,12 @@ New-MsIdClientSecret [[-Length] <int>] [-Base64Encode] [<CommonParameters>]
 
 ```powershell
 New-MsIdClientSecret
-Generates a new client secret 32 characters long.
 ```
 
 ### Example 2
 
 ```powershell
 New-MsIdClientSecret -Length 64 -Base64Encode
-Generates a new client secret 64 bytes long and then base64 encodes it.
 ```
 
 ## Parameters
