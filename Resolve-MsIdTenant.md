@@ -1,5 +1,9 @@
 # Resolve-MsIdTenant
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Resolve TenantId or DomainName to an Azure AD Tenant
@@ -12,6 +16,10 @@ Resolve TenantId or DomainName to an Azure AD Tenant
 Resolve-MsIdTenant [-TenantValue] <string[]> [[-Environment] <string>] [-SkipOidcMetadataEndPoint] [<CommonParameters>]
 ```
 
+## Description
+
+Resolves TenantID or DomainName values to an Azure AD tenant to retrieve metadata about the tenant when resolved
+
 ## Examples
 
 ### Example 1
@@ -20,11 +28,15 @@ Resolve-MsIdTenant [-TenantValue] <string[]> [[-Environment] <string>] [-SkipOid
 Resolve-MsIdTenant -Tenant example.com
 ```
 
+Resolve tenant example.com
+
 ### Example 2
 
 ```powershell
 Resolve-MsIdTenant -TenantId c19543f3-d36c-435c-ad33-18f11b8c1a15
 ```
+
+Resolve tenant guid c19543f3-d36c-435c-ad33-18f11b8c1a15
 
 ### Example 3
 
@@ -32,12 +44,16 @@ Resolve-MsIdTenant -TenantId c19543f3-d36c-435c-ad33-18f11b8c1a15
 Resolve-MsIdTenant -Tenant "example.com","c19543f3-d36c-435c-ad33-18f11b8c1a15"
 ```
 
+Resolve tenant domain, example.com, and tenant guid, c19543f3-d36c-435c-ad33-18f11b8c1a15.
+
 ### Example 4
 
 ```powershell
 $DomainList = get-content .\DomainList.txt
 Resolve-MsIdTenant -Tenant $DomainList
 ```
+
+Resolve tenants in DomainList.txt
 
 ## Parameters
 

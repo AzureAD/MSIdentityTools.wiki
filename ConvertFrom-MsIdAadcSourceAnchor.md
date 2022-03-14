@@ -1,5 +1,9 @@
 # ConvertFrom-MsIdAadcSourceAnchor
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Convert Azure AD Connect metaverse object sourceAnchor or Azure AD ImmutableId to sourceGuid.
@@ -18,11 +22,15 @@ ConvertFrom-MsIdAadcSourceAnchor [-InputObject] <string> [<CommonParameters>]
 ConvertFrom-MsIdAadcSourceAnchor 'AAAAAAAAAAAAAAAAAAAAAA=='
 ```
 
+Convert Azure AD Connect metaverse object sourceAnchor base64 format to sourceGuid.
+
 ### Example 2
 
 ```powershell
 ConvertFrom-MsIdAadcSourceAnchor '00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00'
 ```
+
+Convert Azure AD Connect metaverse object sourceAnchor hex format to sourceGuid.
 
 ## Parameters
 

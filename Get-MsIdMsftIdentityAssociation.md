@@ -1,5 +1,9 @@
 # Get-MsIdMsftIdentityAssociation
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps)
@@ -17,6 +21,8 @@ Get-MsIdMsftIdentityAssociation [-Publisher] <uri> [<CommonParameters>]
 ```powershell
 Get-MsIdMsftIdentityAssociation https://contoso.com/
 ```
+
+Get Microsoft Identity Association Configuration for contoso domain.
 
 ## Parameters
 

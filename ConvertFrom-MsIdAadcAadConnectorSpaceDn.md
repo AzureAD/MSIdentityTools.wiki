@@ -1,5 +1,9 @@
 # ConvertFrom-MsIdAadcAadConnectorSpaceDn
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Convert Azure AD connector space object Distinguished Name (DN) in AAD Connect
@@ -18,11 +22,15 @@ ConvertFrom-MsIdAadcAadConnectorSpaceDn [-InputObject] <string> [<CommonParamete
 ConvertFrom-MsIdAadcAadConnectorSpaceDn 'CN={414141414141414141414141414141414141414141413D3D}'
 ```
 
+Convert Azure AD connector space object DN in AAD Connect to sourceAnchor and sourceGuid.
+
 ### Example 2
 
 ```powershell
 'CN={4F626A656374547970655F30303030303030302D303030302D303030302D303030302D303030303030303030303030}' | ConvertFrom-MsIdAadcAadConnectorSpaceDn
 ```
+
+Convert Azure AD connector space object DN in AAD Connect to cloudAnchor and cloudGuid.
 
 ## Parameters
 

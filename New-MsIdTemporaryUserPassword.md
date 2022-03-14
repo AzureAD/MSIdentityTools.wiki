@@ -1,5 +1,9 @@
 # New-MsIdTemporaryUserPassword
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Generate Random password for user in Azure AD.
@@ -17,6 +21,8 @@ New-MsIdTemporaryUserPassword [<CommonParameters>]
 ```powershell
 New-MsIdTemporaryUserPassword
 ```
+
+Generates a new password.
 
 ## Outputs
 

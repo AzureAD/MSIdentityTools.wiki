@@ -1,5 +1,9 @@
 # Invoke-MsIdAzureAdSamlRequest
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Invoke Saml Request on Azure AD.
@@ -18,6 +22,8 @@ Invoke-MsIdAzureAdSamlRequest [-SamlRequest] <Object[]> [-TenantId <string>] [<C
 $samlRequest = New-MsIdSamlRequest -Issuer 'urn:microsoft:adfs:claimsxray'
 PS > Invoke-MsIdAzureAdSamlRequest $samlRequest.OuterXml
 ```
+
+Create new Saml Request for Claims X-Ray and Invoke on Azure AD.
 
 ## Parameters
 

@@ -1,5 +1,9 @@
 # Get-MsIdO365Endpoints
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Get list of URLs and IP ranges for O365
@@ -10,6 +14,10 @@ Get list of URLs and IP ranges for O365
 Get-MsIdO365Endpoints [[-Cloud] <string>] [-TenantName <string>] [-NoIPv6] [-ServiceAreas <string[]>] [-ClientRequestId <guid>] [<CommonParameters>]
 ```
 
+## Description
+
+http://aka.ms/ipurlws
+
 ## Examples
 
 ### Example 1
@@ -18,17 +26,23 @@ Get-MsIdO365Endpoints [[-Cloud] <string>] [-TenantName <string>] [-NoIPv6] [-Ser
 Get-MsIdO365Endpoints
 ```
 
+Get list of URLs and IP ranges for O365 Worldwide cloud.
+
 ### Example 2
 
 ```powershell
 Get-MsIdO365Endpoints -Cloud China -ServiceAreas Exchange,SharePoint
 ```
 
+Get list of URLs and IP ranges for Exchange and SharePoint in O365 China Cloud.
+
 ### Example 3
 
 ```powershell
 Get-MsIdO365Endpoints -Cloud Worldwide -ServiceAreas Common | Where-Object id -In 54,56,59,96
 ```
+
+Get list of URLs and IP ranges related to Azure Active Directory.
 
 ## Parameters
 

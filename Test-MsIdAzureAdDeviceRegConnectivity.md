@@ -1,5 +1,9 @@
 # Test-MsIdAzureAdDeviceRegConnectivity
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Test connectivity on Windows OS for Azure AD Device Registration
@@ -18,11 +22,15 @@ Test-MsIdAzureAdDeviceRegConnectivity [[-AdfsHostname] <string>] [<CommonParamet
 Test-MsIdAzureAdDeviceRegConnectivity
 ```
 
+Test required hostnames
+
 ### Example 2
 
 ```powershell
 Test-MsIdAzureAdDeviceRegConnectivity -AdfsHostname 'adfs.contoso.com'
 ```
+
+Test required hostnames and ADFS server
 
 ## Parameters
 

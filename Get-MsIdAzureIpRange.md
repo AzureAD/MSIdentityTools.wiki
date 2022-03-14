@@ -1,5 +1,9 @@
 # Get-MsIdAzureIpRange
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Get list of IP ranges for Azure
@@ -26,11 +30,15 @@ Get-MsIdAzureIpRange [[-Cloud] <string>] [-AllServiceTagsAndRegions] [<CommonPar
 Get-MsIdAzureIpRange -AllServiceTagsAndRegions
 ```
 
+Get list of IP ranges for Azure Public cloud catagorized by Service Tag and Region.
+
 ### Example 2
 
 ```powershell
 Get-MsIdAzureIpRange -ServiceTag AzureActiveDirectory
 ```
+
+Get list of IP ranges for Azure Active Directory in Azure Public Cloud.
 
 ### Example 3
 
@@ -38,11 +46,15 @@ Get-MsIdAzureIpRange -ServiceTag AzureActiveDirectory
 Get-MsIdAzureIpRange -Region WestUS
 ```
 
+Get list of IP ranges for West US region of Azure Public Cloud.
+
 ### Example 4
 
 ```powershell
 Get-MsIdAzureIpRange -Cloud China -Region ChinaEast -ServiceTag Storage
 ```
+
+Get list of IP ranges for Storage in ChinaEast region of Azure China Cloud.
 
 ## Parameters
 

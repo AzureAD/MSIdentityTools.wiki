@@ -1,5 +1,9 @@
 # ConvertFrom-MsIdJwtToken
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Convert Msft Identity token structure to PowerShell object.
@@ -18,11 +22,15 @@ ConvertFrom-MsIdJwtToken [-Tokens] <string[]> [<CommonParameters>]
 ConvertFrom-MsIdJwtToken $OpenIdConnectToken
 ```
 
+Convert OAuth Id Token JWS to PowerShell object.
+
 ### Example 2
 
 ```powershell
 ConvertFrom-MsIdJwtToken $AccessToken
 ```
+
+Convert OAuth Access Token JWS to PowerShell object.
 
 ## Parameters
 

@@ -1,5 +1,9 @@
 # Get-MsIdSamlFederationMetadata
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Parse Federation Metadata
@@ -18,17 +22,23 @@ Get-MsIdSamlFederationMetadata [-Issuer] <uri> [[-AppId] <guid>] [<CommonParamet
 Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com -AppType 'Saml' | Get-MsIdSamlFederationMetadata
 ```
 
+Get SAML or WS-Fed Federation Metadata for a specific Microsoft tenant.
+
 ### Example 2
 
 ```powershell
 Get-MsIdAuthorityUri -TenantId tenant.onmicrosoft.com -AppType 'Saml' | Get-MsIdSamlFederationMetadata -AppId 00000000-0000-0000-0000-000000000000
 ```
 
+Get SAML or WS-Fed Federation Metadata for a specific application within a specific Microsoft tenant.
+
 ### Example 3
 
 ```powershell
 Get-MsIdSamlFederationMetadata 'https://adfs.contoso.com'
 ```
+
+Get SAML or WS-Fed Federation Metadata for an ADFS farm.
 
 ## Parameters
 

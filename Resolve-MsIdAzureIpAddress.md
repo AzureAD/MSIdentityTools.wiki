@@ -1,5 +1,9 @@
 # Resolve-MsIdAzureIpAddress
 
+Reference
+
+Module: [MSIdentityTools](./)
+
 ## Synopsis
 
 Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
@@ -27,11 +31,15 @@ $IpAddress = Resolve-DnsName login.microsoftonline.com | Where-Object QueryType 
 PS > Resolve-MsIdAzureIpAddress $IpAddress
 ```
 
+Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
+
 ### Example 2
 
 ```powershell
 Resolve-MsIdAzureIpAddress graph.microsoft.com
 ```
+
+Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
 
 ## Parameters
 
