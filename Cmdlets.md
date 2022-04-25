@@ -11,6 +11,9 @@
 | [Get-MsIdAuthorityUri](./Get-MsIdAuthorityUri) | Build Microsoft Identity Provider Authority URI |
 | [Get-MsIdAzureIpRange](./Get-MsIdAzureIpRange) | Get list of IP ranges for Azure |
 | [Get-MsIdCrossTenantAccessActivity](./Get-MsIdCrossTenantAccessActivity) | Gets cross tenant user sign-in activity |
+| [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral Azure AD tenant.
+
+To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover) |
 | [Get-MsIdMsftIdentityAssociation](./Get-MsIdMsftIdentityAssociation) | Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps) |
 | [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
 | [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
