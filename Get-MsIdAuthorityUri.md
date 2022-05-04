@@ -39,7 +39,7 @@ Get-MsIdAuthorityUri -Msa [-AppType <string>] [<CommonParameters>]
 ### Example 1
 
 ```powershell
-Get-MsIdAuthorityUri
+Get-ErrorMsIdAuthorityUri
 ```
 
 Get common Microsoft authority URI endpoint.
