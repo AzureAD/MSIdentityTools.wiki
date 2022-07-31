@@ -8,15 +8,20 @@
 | [ConvertFrom-MsIdJwtToken](./ConvertFrom-MsIdJwtToken) | Convert Msft Identity token structure to PowerShell object. |
 | [ConvertFrom-MsIdSamlMessage](./ConvertFrom-MsIdSamlMessage) | Convert SAML Message structure to PowerShell object. |
 | [Expand-MsIdJwtTokenPayload](./Expand-MsIdJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
+| [Get-MsIdApplicationIdByAppId](./Get-MsIdApplicationIdByAppId) | Lookup Application Registration by AppId |
 | [Get-MsIdAuthorityUri](./Get-MsIdAuthorityUri) | Build Microsoft Identity Provider Authority URI |
 | [Get-MsIdAzureIpRange](./Get-MsIdAzureIpRange) | Get list of IP ranges for Azure |
 | [Get-MsIdCrossTenantAccessActivity](./Get-MsIdCrossTenantAccessActivity) | Gets cross tenant user sign-in activity |
+| [Get-MsIdGroupWritebackConfiguration](./Get-MsIdGroupWritebackConfiguration) | Gets the group writeback configuration for the group ID |
 | [Get-MsIdHasMicrosoftAccount](./Get-MsIdHasMicrosoftAccount) | Returns true if the user's mail is a Microsoft Account |
-| [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant.<br/>To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover) |
+| [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant.
+
+To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover) |
 | [Get-MsIdMsftIdentityAssociation](./Get-MsIdMsftIdentityAssociation) | Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps) |
 | [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
 | [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
 | [Get-MsIdSamlFederationMetadata](./Get-MsIdSamlFederationMetadata) | Parse Federation Metadata |
+| [Get-MsIdServicePrincipalIdByAppId](./Get-MsIdServicePrincipalIdByAppId) | Lookup Service Principal by AppId |
 | [Get-MsIdSigningKeyThumbprint](./Get-MsIdSigningKeyThumbprint) | Get signing keys used by Azure AD. |
 | [Get-MsIdUnmanagedExternalUser](./Get-MsIdUnmanagedExternalUser) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
 | [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
@@ -31,4 +36,5 @@
 | [Show-MsIdSamlToken](./Show-MsIdSamlToken) | Show Saml Security Token decoded in Web Browser. |
 | [Test-MsIdAzureAdDeviceRegConnectivity](./Test-MsIdAzureAdDeviceRegConnectivity) | Test connectivity on Windows OS for Azure AD Device Registration |
 | [Update-MsIdApplicationSigningKeyThumbprint](./Update-MsIdApplicationSigningKeyThumbprint) | Update a Service Princpal's preferredTokenSigningKeyThumbprint to the specified certificate thumbprint |
+| [Update-MsIdGroupWritebackConfiguration](./Update-MsIdGroupWritebackConfiguration) | Update an Azure AD cloud group settings to writeback as an AD on-premises group |
 
