@@ -14,6 +14,7 @@
 | [Get-MsIdCrossTenantAccessActivity](./Get-MsIdCrossTenantAccessActivity) | Gets cross tenant user sign-in activity |
 | [Get-MsIdGroupWritebackConfiguration](./Get-MsIdGroupWritebackConfiguration) | Gets the group writeback configuration for the group ID |
 | [Get-MsIdHasMicrosoftAccount](./Get-MsIdHasMicrosoftAccount) | Returns true if the user's mail is a Microsoft Account |
+| [Get-MsIdInactiveSignInUser](./Get-MsIdInactiveSignInUser) | Retrieve Users who have not had interactive sign ins since XX days ago |
 | [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant.
 
 To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover) |
@@ -24,6 +25,7 @@ To learn more about viral tenants see [Take over an unmanaged directory as admin
 | [Get-MsIdServicePrincipalIdByAppId](./Get-MsIdServicePrincipalIdByAppId) | Lookup Service Principal by AppId |
 | [Get-MsIdSigningKeyThumbprint](./Get-MsIdSigningKeyThumbprint) | Get signing keys used by Azure AD. |
 | [Get-MsIdUnmanagedExternalUser](./Get-MsIdUnmanagedExternalUser) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
+| [Get-MsIdUnredeemedInvitedUser](./Get-MsIdUnredeemedInvitedUser) | Retrieve Users who have not had interactive sign ins since XX days ago |
 | [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
 | [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
 | [New-MsIdSamlRequest](./New-MsIdSamlRequest) | Create New Saml Request. |
