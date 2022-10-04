@@ -8,6 +8,10 @@
 | [ConvertFrom-MsIdJwtToken](./ConvertFrom-MsIdJwtToken) | Convert Msft Identity token structure to PowerShell object. |
 | [ConvertFrom-MsIdSamlMessage](./ConvertFrom-MsIdSamlMessage) | Convert SAML Message structure to PowerShell object. |
 | [Expand-MsIdJwtTokenPayload](./Expand-MsIdJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
+| [Get-MsIdAdfsSamlToken](./Get-MsIdAdfsSamlToken) | Initiates a SAML logon request to and AD FS server to generate log activity and returns the user token. |
+| [Get-MsIdAdfsSampleApp](./Get-MsIdAdfsSampleApp) | Returns the list of availabe sample AD FS relyng party trust applications available in this module. These applications do NOT use real endpoints and are meant to be used as test applications. |
+| [Get-MsIdAdfsWsFedToken](./Get-MsIdAdfsWsFedToken) | Initiates a Ws-Fed logon request to and AD FS server to generate log activity and returns the user token. |
+| [Get-MsIdAdfsWsTrustToken](./Get-MsIdAdfsWsTrustToken) | Initiates a Ws-Trust logon request to and AD FS server to generate log activity and returns the user token. |
 | [Get-MsIdApplicationIdByAppId](./Get-MsIdApplicationIdByAppId) | Lookup Application Registration by AppId |
 | [Get-MsIdAuthorityUri](./Get-MsIdAuthorityUri) | Build Microsoft Identity Provider Authority URI |
 | [Get-MsIdAzureIpRange](./Get-MsIdAzureIpRange) | Get list of IP ranges for Azure |
@@ -26,10 +30,13 @@ To learn more about viral tenants see [Take over an unmanaged directory as admin
 | [Get-MsIdSigningKeyThumbprint](./Get-MsIdSigningKeyThumbprint) | Get signing keys used by Azure AD. |
 | [Get-MsIdUnmanagedExternalUser](./Get-MsIdUnmanagedExternalUser) | Returns a list of all the external users in the tenant that are unmanaged (viral users). |
 | [Get-MsIdUnredeemedInvitedUser](./Get-MsIdUnredeemedInvitedUser) | Retrieve Users who have not had interactive sign ins since XX days ago |
+| [Import-MsIdAdfsSampleApp](./Import-MsIdAdfsSampleApp) | Imports a list availabe sample AD FS relyng party trust applications available in this module, the list is created by the Get-MsIdAdfsSampleApps cmdlet. These applications do NOT use real endpoints and are meant to be used as test applications. |
+| [Import-MsIdAdfsSamplePolicy](./Import-MsIdAdfsSamplePolicy) | Imports the 'MsId Block Off Corp and VPN' sample AD FS access control policy. This policy is meant to be used as test policy. |
 | [Invoke-MsIdAzureAdSamlRequest](./Invoke-MsIdAzureAdSamlRequest) | Invoke Saml Request on Azure AD. |
 | [New-MsIdClientSecret](./New-MsIdClientSecret) | Generate Random Client Secret for application registration or service principal in Azure AD. |
 | [New-MsIdSamlRequest](./New-MsIdSamlRequest) | Create New Saml Request. |
 | [New-MsIdTemporaryUserPassword](./New-MsIdTemporaryUserPassword) | Generate Random password for user in Azure AD. |
+| [New-MsIdWsTrustRequest](./New-MsIdWsTrustRequest) | Create a WS-Trust request. |
 | [Reset-MsIdExternalUser](./Reset-MsIdExternalUser) | Resets the redemption state of an external user. |
 | [Resolve-MsIdAzureIpAddress](./Resolve-MsIdAzureIpAddress) | Lookup Azure IP address for Azure Cloud, Region, and Service Tag. |
 | [Resolve-MsIdTenant](./Resolve-MsIdTenant) | Resolve TenantId or DomainName to an Azure AD Tenant |
