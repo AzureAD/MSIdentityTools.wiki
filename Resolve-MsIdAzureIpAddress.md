@@ -13,13 +13,13 @@ Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
 ### InputObject 
 
 ```powershell
-Resolve-MsIdAzureIpAddress [-InputObjects] <Object[]> [<CommonParameters>]
+Resolve-MsIdAzureIpAddress [-InputObjects] <Object[]> [-Clouds <string[]>] [-ForceRefresh] [<CommonParameters>]
 ```
 
 ### IpAddress 
 
 ```powershell
-Resolve-MsIdAzureIpAddress [-IpAddresses] <ipaddress[]> [<CommonParameters>]
+Resolve-MsIdAzureIpAddress [-IpAddresses] <ipaddress[]> [-Clouds <string[]>] [-ForceRefresh] [<CommonParameters>]
 ```
 
 ## Examples
@@ -63,6 +63,30 @@ Accept wildcard characters: false
 Type: IPAddress[]
 Required: true
 Default value: None
+Accept pipeline input: false
+Accept wildcard characters: false
+```
+
+### -Clouds
+
+  Name of Azure Cloud. Valid values are: Public, Government, Germany, China
+
+```yaml
+Type: String[]
+Required: false
+Default value: @('Public', 'Government', 'Germany', 'China')
+Accept pipeline input: false
+Accept wildcard characters: false
+```
+
+### -ForceRefresh
+
+  Bypass cache and download data again.
+
+```yaml
+Type: SwitchParameter
+Required: false
+Default value: False
 Accept pipeline input: false
 Accept wildcard characters: false
 ```
