@@ -12,8 +12,6 @@ To learn more about viral tenants see [Take over an unmanaged directory as admin
 
 ## Syntax
 
-### Parameter Set 1 
-
 ```powershell
 Get-MsIdIsViralUser [-Mail] <string> [<CommonParameters>]
 ```

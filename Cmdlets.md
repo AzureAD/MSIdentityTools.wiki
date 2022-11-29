@@ -2,6 +2,7 @@
 
 | Command | Synopsys |
 | --- | --- |
+| [Clear-MsIdAppConsent](./Clear-MsIdAppConsent) | Remove Existing Consent to an Azure AD Service Principal. |
 | [Confirm-MsIdJwtTokenSignature](./Confirm-MsIdJwtTokenSignature) | Validate the digital signature for JSON Web Token. |
 | [ConvertFrom-MsIdAadcAadConnectorSpaceDn](./ConvertFrom-MsIdAadcAadConnectorSpaceDn) | Convert Azure AD connector space object Distinguished Name (DN) in AAD Connect |
 | [ConvertFrom-MsIdAadcSourceAnchor](./ConvertFrom-MsIdAadcSourceAnchor) | Convert Azure AD Connect metaverse object sourceAnchor or Azure AD ImmutableId to sourceGuid. |

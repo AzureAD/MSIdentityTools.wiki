@@ -10,8 +10,6 @@ Returns true if the user's mail is a Microsoft Account
 
 ## Syntax
 
-### Parameter Set 1 
-
 ```powershell
 Get-MsIdHasMicrosoftAccount [-Mail] <string> [<CommonParameters>]
 ```
