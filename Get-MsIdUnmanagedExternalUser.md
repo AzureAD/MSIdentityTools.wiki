@@ -10,8 +10,6 @@ Returns a list of all the external users in the tenant that are unmanaged (viral
 
 ## Syntax
 
-### Parameter Set 1 
-
 ```powershell
 Get-MsIdUnmanagedExternalUser [[-Type] <string>] [<CommonParameters>]
 ```
