@@ -1,7 +1,8 @@
 Welcome to the MSIdentityTools wiki!
 
 # Overview
-MSIdentityTools is a collection of utility cmdlets for Microsoft Entra that are built using [Microsoft Graph PowerShell](https://github.com/microsoftgraph/msgraph-sdk-powershell)
+The Microsoft Identity Tools PowerShell module provides various tools for performing enhanced Identity administration activities. It is intended to address more complex business scenarios that can't be met solely with the use of MS Graph PowerShell SDK module.
+
 
 ## Installation
 ```powershell
