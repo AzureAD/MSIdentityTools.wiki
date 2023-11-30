@@ -36,7 +36,7 @@ Test required hostnames and ADFS server
 
 ### -AdfsHostname
 
-  ADFS Server
+    ADFS Server
 
 ```yaml
 Type: String

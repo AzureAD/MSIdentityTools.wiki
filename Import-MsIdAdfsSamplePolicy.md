@@ -42,7 +42,7 @@ Create the policy to the local AD FS server and apply it to to the list of appli
 
 ### -Locations
 
-  Network locations
+    Network locations
 
 ```yaml
 Type: String[]
@@ -54,7 +54,7 @@ Accept wildcard characters: false
 
 ### -ApplyTo
 
-  Relying party names to apply the policy
+    Relying party names to apply the policy
 
 ```yaml
 Type: String[]

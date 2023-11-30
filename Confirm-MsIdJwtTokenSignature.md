@@ -36,7 +36,7 @@ Validate the access token was signed by token issuer based on the OIDC Provider 
 
 ### -Tokens
 
-  JSON Web Token (JWT)
+    JSON Web Token (JWT)
 
 ```yaml
 Type: String[]

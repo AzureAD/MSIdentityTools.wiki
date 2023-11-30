@@ -48,7 +48,7 @@ Get list of URLs and IP ranges related to Azure Active Directory.
 
 ### -Cloud
 
-  Name of O365 Cloud. Valid values are: 'Worldwide','USGovGCCHigh','USGovDoD','Germany','China'
+    Name of O365 Cloud. Valid values are: 'Worldwide','USGovGCCHigh','USGovDoD','Germany','China'
 
 ```yaml
 Type: String
@@ -60,7 +60,7 @@ Accept wildcard characters: false
 
 ### -TenantName
 
-  Office 365 tenant name.
+    Office 365 tenant name.
 
 ```yaml
 Type: String
@@ -72,7 +72,7 @@ Accept wildcard characters: false
 
 ### -NoIPv6
 
-  Exclude IPv6 addresses from the output
+    Exclude IPv6 addresses from the output
 
 ```yaml
 Type: SwitchParameter
@@ -84,7 +84,7 @@ Accept wildcard characters: false
 
 ### -ServiceAreas
 
-  Name of Service Area.
+    Name of Service Area.
 
 ```yaml
 Type: String[]
@@ -96,7 +96,7 @@ Accept wildcard characters: false
 
 ### -ClientRequestId
 
-  Client Request Id.
+    Client Request Id.
 
 ```yaml
 Type: Guid

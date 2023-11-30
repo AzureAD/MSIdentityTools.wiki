@@ -52,7 +52,7 @@ Export the certificates to a folder destination.
 
 ### -Tenant
 
-  Tenant ID
+    Tenant ID
 
 ```yaml
 Type: Object
@@ -64,7 +64,7 @@ Accept wildcard characters: false
 
 ### -Environment
 
-  Cloud environment
+    Cloud environment
 
 ```yaml
 Type: Object
@@ -76,7 +76,7 @@ Accept wildcard characters: false
 
 ### -Latest
 
-  Return the latest certificate
+    Return the latest certificate
 
 ```yaml
 Type: SwitchParameter
@@ -88,7 +88,7 @@ Accept wildcard characters: false
 
 ### -DownloadPath
 
-  Location to save certificate
+    Location to save certificate
 
 ```yaml
 Type: String

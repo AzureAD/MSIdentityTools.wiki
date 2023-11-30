@@ -80,7 +80,7 @@ Get Microsoft IdP authority URI endpoint for a specific organization B2C tenant 
 
 ### -AzureAd
 
-  Use endpoint for organizational accounts (Azure AD).
+    Use endpoint for organizational accounts (Azure AD).
 
 ```yaml
 Type: SwitchParameter
@@ -92,7 +92,7 @@ Accept wildcard characters: false
 
 ### -AzureAdB2c
 
-  Use endpoint for organizational B2C accounts (Azure AD B2C).
+    Use endpoint for organizational B2C accounts (Azure AD B2C).
 
 ```yaml
 Type: SwitchParameter
@@ -104,7 +104,7 @@ Accept wildcard characters: false
 
 ### -Msa
 
-  Use endpoint for Microsoft consumer accounts (MSA).
+    Use endpoint for Microsoft consumer accounts (MSA).
 
 ```yaml
 Type: SwitchParameter
@@ -116,7 +116,7 @@ Accept wildcard characters: false
 
 ### -TenantName
 
-  Name of Azure AD tenant. For example: <TenantName>.onmicrosoft.com
+    Name of Azure AD tenant. For example: <TenantName>.onmicrosoft.com
 
 ```yaml
 Type: String
@@ -128,7 +128,7 @@ Accept wildcard characters: false
 
 ### -TenantId
 
-  Azure AD tenant GUID or verified domain name. For example: contoso.onmicrosoft.com or contoso.com
+    Azure AD tenant GUID or verified domain name. For example: contoso.onmicrosoft.com or contoso.com
 
 ```yaml
 Type: String
@@ -140,7 +140,7 @@ Accept wildcard characters: false
 
 ### -Policy
 
-  Name of B2C Policy defined in Azure AD B2C tenant.
+    Name of B2C Policy defined in Azure AD B2C tenant.
 
 ```yaml
 Type: String
@@ -152,7 +152,7 @@ Accept wildcard characters: false
 
 ### -AppType
 
-  Type of app integration ('OAuth2','Saml','WsFed'). 'OAuth2' is default.
+    Type of app integration ('OAuth2','Saml','WsFed'). 'OAuth2' is default.
 
 ```yaml
 Type: String
@@ -164,7 +164,7 @@ Accept wildcard characters: false
 
 ### -OAuth2EndpointVersion
 
-  OAuth2 endpoint version ('v1.0','v2.0'). v2.0 is default.
+    OAuth2 endpoint version ('v1.0','v2.0'). v2.0 is default.
 
 ```yaml
 Type: String

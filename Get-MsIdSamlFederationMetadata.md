@@ -44,7 +44,7 @@ Get SAML or WS-Fed Federation Metadata for an ADFS farm.
 
 ### -Issuer
 
-  Identity Provider Authority URI
+    Identity Provider Authority URI
 
 ```yaml
 Type: Uri
@@ -56,7 +56,7 @@ Accept wildcard characters: false
 
 ### -AppId
 
-  Azure AD Application Id
+    Azure AD Application Id
 
 ```yaml
 Type: Guid

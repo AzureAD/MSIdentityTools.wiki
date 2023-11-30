@@ -29,7 +29,7 @@ Create new Saml Request for Claims X-Ray and Invoke on Azure AD.
 
 ### -SamlRequest
 
-  SAML Request
+    SAML Request
 
 ```yaml
 Type: Object[]
@@ -41,7 +41,7 @@ Accept wildcard characters: false
 
 ### -TenantId
 
-  Azure AD Tenant Id
+    Azure AD Tenant Id
 
 ```yaml
 Type: String

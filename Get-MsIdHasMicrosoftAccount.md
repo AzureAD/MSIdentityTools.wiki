@@ -28,7 +28,7 @@ Check if the mail address has a Microsoft account
 
 ### -Mail
 
-  The email address of the external user.
+    The email address of the external user.
 
 ```yaml
 Type: String

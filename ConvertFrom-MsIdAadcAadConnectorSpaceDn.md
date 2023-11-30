@@ -36,7 +36,7 @@ Convert Azure AD connector space object DN in AAD Connect to cloudAnchor and clo
 
 ### -InputObject
 
-  Azure AD Connector Space DN from AAD Connect
+    Azure AD Connector Space DN from AAD Connect
 
 ```yaml
 Type: String

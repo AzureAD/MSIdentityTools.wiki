@@ -52,7 +52,7 @@ Gets a list of all the external users that are from an unmanaged/viral tenant or
 
 ### -Type
 
-  The type of unmanaged user to return
+    The type of unmanaged user to return
 
 ```yaml
 Type: String

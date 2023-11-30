@@ -50,7 +50,7 @@ Get all Ws-Fed relying party trusts from the AD FS server excluding Azure AD and
 
 ### -WtRealm
 
-  Enter the application identifier
+    Enter the application identifier
 
 ```yaml
 Type: String
@@ -62,7 +62,7 @@ Accept wildcard characters: false
 
 ### -HostName
 
-  Enter host name for the AD FS server
+    Enter host name for the AD FS server
 
 ```yaml
 Type: String
@@ -74,7 +74,7 @@ Accept wildcard characters: false
 
 ### -Credential
 
-  Provide the credential for the user to be signed in
+    Provide the credential for the user to be signed in
 
 ```yaml
 Type: PSCredential

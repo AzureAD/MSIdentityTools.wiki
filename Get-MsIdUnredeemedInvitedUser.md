@@ -28,7 +28,7 @@ Retrieve Users who have been invited but have not redeemed greater than XX days 
 
 ### -InvitedBeforeDaysAgo
 
-  External User Invited XX Days Ago
+    External User Invited XX Days Ago
 
 ```yaml
 Type: Int32

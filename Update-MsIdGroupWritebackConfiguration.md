@@ -60,7 +60,7 @@ For all M365 Groups in the tenant, set the WritebackEnabled to false to prevent 
 
 ### -GroupId
 
-  Group Object ID
+    Group Object ID
 
 ```yaml
 Type: String[]
@@ -72,7 +72,7 @@ Accept wildcard characters: false
 
 ### -Group
 
-  Group Object
+    Group Object
 
 ```yaml
 Type: Object[]
@@ -84,7 +84,7 @@ Accept wildcard characters: false
 
 ### -WriteBackEnabled
 
-  WritebackEnabled true or false
+    WritebackEnabled true or false
 
 ```yaml
 Type: Boolean
@@ -96,7 +96,7 @@ Accept wildcard characters: false
 
 ### -WriteBackOnPremGroupType
 
-  On-Premises Group Type cloud group is written back as
+    On-Premises Group Type cloud group is written back as
 
 ```yaml
 Type: String

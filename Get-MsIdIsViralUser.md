@@ -30,7 +30,7 @@ Check if the mail address is from a viral tenant.
 
 ### -Mail
 
-  The email address of the external user.
+    The email address of the external user.
 
 ```yaml
 Type: String

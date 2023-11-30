@@ -28,7 +28,7 @@ Return the application registration id matching appId, 10000000-0000-0000-0000-0
 
 ### -AppId
 
-  AppID of the Application Registration
+    AppID of the Application Registration
 
 ```yaml
 Type: String[]

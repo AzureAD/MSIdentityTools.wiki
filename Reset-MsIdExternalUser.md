@@ -70,7 +70,7 @@ Resets the invitation state of all unmanaged external users in the tenant.
 
 ### -UserId
 
-  ObjectId of external user
+    ObjectId of external user
 
 ```yaml
 Type: String
@@ -82,7 +82,7 @@ Accept wildcard characters: false
 
 ### -User
 
-  User object of external user
+    User object of external user
 
 ```yaml
 Type: PSObject
@@ -94,7 +94,7 @@ Accept wildcard characters: false
 
 ### -InviteRedirectUrl
 
-  The url to redirect the user to after they redeem the link
+    The url to redirect the user to after they redeem the link
 Defaults to My Apps page of the inviter's home tenant. https://myapps.microsoft.com?tenantId={tenantId}
 
 ```yaml
@@ -107,7 +107,7 @@ Accept wildcard characters: false
 
 ### -SendInvitationMessage
 
-  Sends an email notification to the user with the guest invitation redemption link
+    Sends an email notification to the user with the guest invitation redemption link
 
 ```yaml
 Type: SwitchParameter

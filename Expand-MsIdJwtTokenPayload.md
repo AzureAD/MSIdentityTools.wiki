@@ -28,7 +28,7 @@ Extract Json Web Token (JWT) payload from JWS structure to PowerShell object.
 
 ### -Tokens
 
-  JSON Web Token (JWT)
+    JSON Web Token (JWT)
 
 ```yaml
 Type: String[]

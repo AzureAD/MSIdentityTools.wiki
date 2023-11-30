@@ -45,7 +45,7 @@ Lookup Azure IP address for Azure Cloud, Region, and Service Tag.
 
 ### -InputObjects
 
-  DNS Name or IP Address
+    DNS Name or IP Address
 
 ```yaml
 Type: Object[]
@@ -57,7 +57,7 @@ Accept wildcard characters: false
 
 ### -IpAddresses
 
-  IP Address of Azure Service
+    IP Address of Azure Service
 
 ```yaml
 Type: IPAddress[]
@@ -69,7 +69,7 @@ Accept wildcard characters: false
 
 ### -Clouds
 
-  Name of Azure Cloud. Valid values are: Public, Government, Germany, China
+    Name of Azure Cloud. Valid values are: Public, Government, Germany, China
 
 ```yaml
 Type: String[]
@@ -81,7 +81,7 @@ Accept wildcard characters: false
 
 ### -ForceRefresh
 
-  Bypass cache and download data again.
+    Bypass cache and download data again.
 
 ```yaml
 Type: SwitchParameter

@@ -59,7 +59,7 @@ Resolve tenants in DomainList.txt
 
 ### -TenantValue
 
-  The TenantId in GUID Format or TenantDomainName in DNS Name format to attempt to resolve to Azure AD tenant
+    The TenantId in GUID Format or TenantDomainName in DNS Name format to attempt to resolve to Azure AD tenant
 
 ```yaml
 Type: String[]
@@ -71,7 +71,7 @@ Accept wildcard characters: false
 
 ### -Environment
 
-  Environment to Resolve Azure AD Tenant In (Global, USGov, China, USGovDoD, Germany)
+    Environment to Resolve Azure AD Tenant In (Global, USGov, China, USGovDoD, Germany)
 
 ```yaml
 Type: String
@@ -83,7 +83,7 @@ Accept wildcard characters: false
 
 ### -SkipOidcMetadataEndPoint
 
-  Include resolving the value to an Azure AD tenant by the OIDC Metadata endpoint
+    Include resolving the value to an Azure AD tenant by the OIDC Metadata endpoint
 
 ```yaml
 Type: SwitchParameter

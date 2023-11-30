@@ -52,7 +52,7 @@ Get the WritebackConfiguration for all M365 Groups in the tenant
 
 ### -GroupId
 
-  Group Object ID
+    Group Object ID
 
 ```yaml
 Type: String[]
@@ -64,7 +64,7 @@ Accept wildcard characters: false
 
 ### -Group
 
-  Group Object
+    Group Object
 
 ```yaml
 Type: Object[]

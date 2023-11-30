@@ -51,7 +51,7 @@ Get the latest signing key thumbprint and set it as the perferred signing key on
 
 ### -Tenant
 
-  Tenant ID
+    Tenant ID
 
 ```yaml
 Type: Object
@@ -63,7 +63,7 @@ Accept wildcard characters: false
 
 ### -ApplicationId
 
-  Application ID
+    Application ID
 
 ```yaml
 Type: String
@@ -75,7 +75,7 @@ Accept wildcard characters: false
 
 ### -KeyThumbprint
 
-  Thumbprint of certificate
+    Thumbprint of certificate
 
 ```yaml
 Type: String
@@ -87,7 +87,7 @@ Accept wildcard characters: false
 
 ### -Default
 
-  Return preferredTokenSigningKeyThumbprint to default value
+    Return preferredTokenSigningKeyThumbprint to default value
 
 ```yaml
 Type: SwitchParameter

@@ -28,7 +28,7 @@ Return the service principal id matching appId, 10000000-0000-0000-0000-00000000
 
 ### -AppId
 
-  AppID of the Service Principal
+    AppID of the Service Principal
 
 ```yaml
 Type: String[]

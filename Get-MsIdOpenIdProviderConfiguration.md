@@ -44,7 +44,7 @@ Get OpenId Provider Configuration for Microsoft consumer accounts (MSA).
 
 ### -Issuer
 
-  Identity Provider Authority URI
+    Identity Provider Authority URI
 
 ```yaml
 Type: Uri
@@ -56,7 +56,7 @@ Accept wildcard characters: false
 
 ### -Keys
 
-  Return configuration keys
+    Return configuration keys
 
 ```yaml
 Type: SwitchParameter

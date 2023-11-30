@@ -28,7 +28,7 @@ Create New Saml Request for Claims X-Ray.
 
 ### -Issuer
 
-  Azure AD uses this attribute to populate the InResponseTo attribute of the returned response.
+    Azure AD uses this attribute to populate the InResponseTo attribute of the returned response.
 
 ```yaml
 Type: String
@@ -40,7 +40,7 @@ Accept wildcard characters: false
 
 ### -AssertionConsumerServiceURL
 
-  If provided, this parameter must match the RedirectUri of the cloud service in Azure AD.
+    If provided, this parameter must match the RedirectUri of the cloud service in Azure AD.
 
 ```yaml
 Type: String
@@ -52,7 +52,7 @@ Accept wildcard characters: false
 
 ### -IsPassive
 
-  If this is true, Azure AD will attempt to authenticate the user silently using the session cookie.
+    If this is true, Azure AD will attempt to authenticate the user silently using the session cookie.
 
 ```yaml
 Type: SwitchParameter
@@ -64,7 +64,7 @@ Accept wildcard characters: false
 
 ### -ForceAuthn
 
-  If true, it means that the user will be forced to re-authenticate, even if they have a valid session with Azure AD.
+    If true, it means that the user will be forced to re-authenticate, even if they have a valid session with Azure AD.
 
 ```yaml
 Type: SwitchParameter
@@ -76,7 +76,7 @@ Accept wildcard characters: false
 
 ### -NameIDPolicyFormat
 
-  Tailors the name identifier in the subjects of assertions.
+    Tailors the name identifier in the subjects of assertions.
 
 ```yaml
 Type: String
@@ -88,7 +88,7 @@ Accept wildcard characters: false
 
 ### -RequestedAuthnContext
 
-  Specifies the authentication context requirements of authentication statements returned in response to a request or query.
+    Specifies the authentication context requirements of authentication statements returned in response to a request or query.
 
 ```yaml
 Type: String[]
@@ -100,7 +100,7 @@ Accept wildcard characters: false
 
 ### -RequestedAuthnContextComparison
 
-  Specifies the comparison method used to evaluate the requested context classes or statements, one of "exact", "minimum", "maximum", or "better".
+    Specifies the comparison method used to evaluate the requested context classes or statements, one of "exact", "minimum", "maximum", or "better".
 
 ```yaml
 Type: String
@@ -112,7 +112,7 @@ Accept wildcard characters: false
 
 ### -DeflateAndEncode
 
-  Deflate and Base64 Encode the Saml Request
+    Deflate and Base64 Encode the Saml Request
 
 ```yaml
 Type: SwitchParameter
@@ -124,7 +124,7 @@ Accept wildcard characters: false
 
 ### -UrlEncode
 
-  Url Encode the Deflated and Base64 Encoded Saml Request
+    Url Encode the Deflated and Base64 Encoded Saml Request
 
 ```yaml
 Type: SwitchParameter

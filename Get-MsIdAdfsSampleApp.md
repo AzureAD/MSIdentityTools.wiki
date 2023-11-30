@@ -36,7 +36,7 @@ Get only SampleAppName sample AD FS app (replace SampleAppName by one of the ava
 
 ### -Name
 
-  Sample applications name
+    Sample applications name
 
 ```yaml
 Type: String

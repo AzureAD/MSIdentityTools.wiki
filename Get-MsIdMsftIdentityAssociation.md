@@ -28,7 +28,7 @@ Get Microsoft Identity Association Configuration for contoso domain.
 
 ### -Publisher
 
-  Publisher Domain. For example: https://contoso.com/
+    Publisher Domain. For example: https://contoso.com/
 
 ```yaml
 Type: Uri

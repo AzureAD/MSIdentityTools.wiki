@@ -36,7 +36,7 @@ Convert Azure AD Connect metaverse object sourceAnchor hex format to sourceGuid.
 
 ### -InputObject
 
-  Azure AD Connect metaverse object sourceAnchor.
+    Azure AD Connect metaverse object sourceAnchor.
 
 ```yaml
 Type: String

@@ -60,7 +60,7 @@ Get list of IP ranges for Storage in ChinaEast region of Azure China Cloud.
 
 ### -Cloud
 
-  Name of Azure Cloud. Valid values are: Public, Government, Germany, China
+    Name of Azure Cloud. Valid values are: Public, Government, Germany, China
 
 ```yaml
 Type: String
@@ -72,7 +72,7 @@ Accept wildcard characters: false
 
 ### -Region
 
-  Name of Region. Use AllServiceTagsAndRegions parameter to see valid regions.
+    Name of Region. Use AllServiceTagsAndRegions parameter to see valid regions.
 Default Cloud parameter value
 Default ServiceTag parameter value
 $StartPosition = $host.UI.RawUI.CursorPosition
@@ -92,7 +92,7 @@ Accept wildcard characters: false
 
 ### -ServiceTag
 
-  Name of Service Tag. Use AllServiceTagsAndRegions parameter to see valid service tags.
+    Name of Service Tag. Use AllServiceTagsAndRegions parameter to see valid service tags.
 Default Cloud parameter value
 Default Region parameter value
 Write-Host '...' -NoNewline
@@ -109,7 +109,7 @@ Accept wildcard characters: false
 
 ### -AllServiceTagsAndRegions
 
-  List all IP ranges catagorized by Service Tag and Region.
+    List all IP ranges catagorized by Service Tag and Region.
 
 ```yaml
 Type: SwitchParameter
@@ -121,7 +121,7 @@ Accept wildcard characters: false
 
 ### -ForceRefresh
 
-  Bypass cache and download data again.
+    Bypass cache and download data again.
 
 ```yaml
 Type: SwitchParameter

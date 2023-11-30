@@ -36,7 +36,7 @@ Generates a new client secret 64 bytes long and then base64 encodes it.
 
 ### -Length
 
-  Specifies the number of random characters or bytes to generate.
+    Specifies the number of random characters or bytes to generate.
 
 ```yaml
 Type: Int32
@@ -48,7 +48,7 @@ Accept wildcard characters: false
 
 ### -Base64Encode
 
-  Generate a binary key and encode it to base64.
+    Generate a binary key and encode it to base64.
 
 ```yaml
 Type: SwitchParameter

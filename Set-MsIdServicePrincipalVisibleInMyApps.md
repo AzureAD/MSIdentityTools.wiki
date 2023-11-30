@@ -74,7 +74,7 @@ Provides a 'whatif' analysis to show what would've been updated without the -Wha
 
 ### -Visible
 
-  Whether to show or hide the SP. Supply $true or $false.
+    Whether to show or hide the SP. Supply $true or $false.
 
 ```yaml
 Type: Boolean
@@ -86,7 +86,7 @@ Accept wildcard characters: false
 
 ### -InFile
 
-  A file specifying the list of SP IDs to process. Provide one guid per line with no other characters.
+    A file specifying the list of SP IDs to process. Provide one guid per line with no other characters.
 
 ```yaml
 Type: String
@@ -98,7 +98,7 @@ Accept wildcard characters: false
 
 ### -OutFile
 
-  (Optional) The list of changed SPs is written to a file at this location for easy recovery. A default file will be generated if a path is not provided.
+    (Optional) The list of changed SPs is written to a file at this location for easy recovery. A default file will be generated if a path is not provided.
 
 ```yaml
 Type: String
@@ -110,7 +110,7 @@ Accept wildcard characters: false
 
 ### -WhatIf
 
-  (Optional) When set, shows which SPs would be changed without changing them.
+    (Optional) When set, shows which SPs would be changed without changing them.
 
 ```yaml
 Type: SwitchParameter
@@ -122,7 +122,7 @@ Accept wildcard characters: false
 
 ### -Top
 
-  (Optional) The number of SPs to process from the list with each request. Default 100.
+    (Optional) The number of SPs to process from the list with each request. Default 100.
 
 ```yaml
 Type: Int32
@@ -134,7 +134,7 @@ Accept wildcard characters: false
 
 ### -Skip
 
-  (Optional) Determines where in the list to begin executing.
+    (Optional) Determines where in the list to begin executing.
 
 ```yaml
 Type: Int32
@@ -146,7 +146,7 @@ Accept wildcard characters: false
 
 ### -Continue
 
-  (Optional) After a failure due to request throttling, set this to the number of inputs that were evaluated before throttling began on the previous request.
+    (Optional) After a failure due to request throttling, set this to the number of inputs that were evaluated before throttling began on the previous request.
 
 ```yaml
 Type: Int32

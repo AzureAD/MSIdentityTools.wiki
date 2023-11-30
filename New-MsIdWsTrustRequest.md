@@ -28,7 +28,7 @@ Create a Ws-Trust request for the application urn:federation:MicrosoftOnline.
 
 ### -Identifier
 
-  Application identifier
+    Application identifier
 
 ```yaml
 Type: String
@@ -40,7 +40,7 @@ Accept wildcard characters: false
 
 ### -Endpoint
 
-  Host name for the AD FS server
+    Host name for the AD FS server
 
 ```yaml
 Type: String
@@ -52,7 +52,7 @@ Accept wildcard characters: false
 
 ### -Credential
 
-  Credential for the user to be signed in
+    Credential for the user to be signed in
 
 ```yaml
 Type: PSCredential

@@ -28,7 +28,7 @@ Convert Saml Message to XML object.
 
 ### -InputObject
 
-  SAML Message
+    SAML Message
 
 ```yaml
 Type: String[]

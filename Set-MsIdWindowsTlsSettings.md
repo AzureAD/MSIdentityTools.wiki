@@ -36,7 +36,7 @@ Disables TLS 1.1 and earlier for the entire operating system.
 
 ### -DotNetFwUseSystemDefault
 
-  System-wide .NET Framework setting to allow the operating system to choose the protocol.
+    System-wide .NET Framework setting to allow the operating system to choose the protocol.
 
 ```yaml
 Type: SwitchParameter
@@ -48,7 +48,7 @@ Accept wildcard characters: false
 
 ### -DotNetFwUseStrongCrypto
 
-  System-wide .NET Framework setting to use more secure network protocols (TLS 1.2, TLS 1.1, and TLS 1.0) and blocks protocols that are not secure.
+    System-wide .NET Framework setting to use more secure network protocols (TLS 1.2, TLS 1.1, and TLS 1.0) and blocks protocols that are not secure.
 
 ```yaml
 Type: SwitchParameter
@@ -60,7 +60,7 @@ Accept wildcard characters: false
 
 ### -IEDisableLegacySecurityProtocols
 
-  Internet Explorer (Internet Options) setting to disable use of TLS 1.1 and earlier.
+    Internet Explorer (Internet Options) setting to disable use of TLS 1.1 and earlier.
 
 ```yaml
 Type: SwitchParameter
@@ -72,7 +72,7 @@ Accept wildcard characters: false
 
 ### -DisableClientLegacyTlsVersions
 
-  System-wide Windows Secure Channel setting to disable all use of TLS 1.1 and earlier.
+    System-wide Windows Secure Channel setting to disable all use of TLS 1.1 and earlier.
 
 ```yaml
 Type: SwitchParameter

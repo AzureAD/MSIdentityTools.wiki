@@ -28,7 +28,7 @@ Retrieve Users who have not signed in since 30 days ago from today
 
 ### -LastSignInBeforeDaysAgo
 
-  User Last Sign In Activity is before Days ago
+    User Last Sign In Activity is before Days ago
 
 ```yaml
 Type: Int32
@@ -40,7 +40,7 @@ Accept wildcard characters: false
 
 ### -UserType
 
-  Return results for All, Member, or Guest userTypes
+    Return results for All, Member, or Guest userTypes
 
 ```yaml
 Type: String

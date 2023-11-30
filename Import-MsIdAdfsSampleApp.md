@@ -44,7 +44,7 @@ Import only the SampleAppName sample AD FS app to the local AD FS server (replac
 
 ### -Application
 
-  Application identifier
+    Application identifier
 
 ```yaml
 Type: Object[]
@@ -56,7 +56,7 @@ Accept wildcard characters: false
 
 ### -NamePreffix
 
-  Name prefix for the AD FS relying party
+    Name prefix for the AD FS relying party
 
 ```yaml
 Type: String
@@ -68,7 +68,7 @@ Accept wildcard characters: false
 
 ### -Force
 
-  Apply sample app default parameters to existing apps
+    Apply sample app default parameters to existing apps
 
 ```yaml
 Type: SwitchParameter
