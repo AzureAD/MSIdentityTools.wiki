@@ -8,13 +8,15 @@ Module: [MSIdentityTools](./)
 
 Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant.
 
-To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover)
-
 ## Syntax
 
 ```powershell
 Get-MsIdIsViralUser [-Mail] <string> [<CommonParameters>]
 ```
+
+## Description
+
+To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover)
 
 ## Examples
 

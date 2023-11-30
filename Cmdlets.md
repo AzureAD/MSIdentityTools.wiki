@@ -23,9 +23,7 @@
 | [Get-MsIdGroupWritebackConfiguration](./Get-MsIdGroupWritebackConfiguration) | Gets the group writeback configuration for the group ID |
 | [Get-MsIdHasMicrosoftAccount](./Get-MsIdHasMicrosoftAccount) | Returns true if the user's mail is a Microsoft Account |
 | [Get-MsIdInactiveSignInUser](./Get-MsIdInactiveSignInUser) | Retrieve Users who have not had interactive sign ins since XX days ago |
-| [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant.
-
-To learn more about viral tenants see [Take over an unmanaged directory as administrator in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/enterprise-users/domains-admin-takeover) |
+| [Get-MsIdIsViralUser](./Get-MsIdIsViralUser) | Returns true if the user's mail domain is a viral (unmanaged) Azure AD tenant. |
 | [Get-MsIdMsftIdentityAssociation](./Get-MsIdMsftIdentityAssociation) | Parse Microsoft Identity Association Configuration for a Public Domain (such as published apps) |
 | [Get-MsIdO365Endpoints](./Get-MsIdO365Endpoints) | Get list of URLs and IP ranges for O365 |
 | [Get-MsIdOpenIdProviderConfiguration](./Get-MsIdOpenIdProviderConfiguration) | Parse OpenId Provider Configuration and Keys |
