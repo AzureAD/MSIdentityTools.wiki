@@ -10,6 +10,7 @@
 | [ConvertFrom-MsIdSamlMessage](./ConvertFrom-MsIdSamlMessage) | Convert SAML Message structure to PowerShell object. |
 | [ConvertFrom-MsIdUniqueTokenIdentifier](./ConvertFrom-MsIdUniqueTokenIdentifier) | Convert Azure AD Unique Token Identifier to Request Id. |
 | [Expand-MsIdJwtTokenPayload](./Expand-MsIdJwtTokenPayload) | Extract Json Web Token (JWT) payload from JWS structure to PowerShell object. |
+| [Export-MsIdAppConsentGrantReport](./Export-MsIdAppConsentGrantReport) | Lists and categorizes privilege for delegated permissions (OAuth2PermissionGrants) and application permissions (AppRoleAssignments). |
 | [Find-MsIdUnprotectedUsersWithAdminRoles](./Find-MsIdUnprotectedUsersWithAdminRoles) | Find Users with Admin Roles that are not registered for MFA |
 | [Get-MsIdAdfsSamlToken](./Get-MsIdAdfsSamlToken) | Initiates a SAML logon request to and AD FS server to generate log activity and returns the user token. |
 | [Get-MsIdAdfsSampleApp](./Get-MsIdAdfsSampleApp) | Returns the list of availabe sample AD FS relyng party trust applications available in this module. These applications do NOT use real endpoints and are meant to be used as test applications. |
