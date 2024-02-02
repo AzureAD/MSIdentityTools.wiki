@@ -24,10 +24,7 @@ Export-MsIdAppConsentGrantReport [-ReportOutputType <string>] [-ExcelWorkbookPat
 
 ## Description
 
-This cmdlet requires the ImportExcel module to be installed.
-This module can be installed from the PowerShell Gallery with the following command:
-
-Install-Module ImportExcel
+This cmdlet requires the `ImportExcel` module to be installed if you use the `-ReportOutputType ExcelWorkbook` parameter.
 
 ## Examples
 
