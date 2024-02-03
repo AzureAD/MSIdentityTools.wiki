@@ -7,19 +7,14 @@ Module: [MSIdentityTools](./)
 ## Synopsis
 
 Lists and categorizes privilege for delegated permissions (OAuth2PermissionGrants) and application permissions (AppRoleAssignments).
+NOTE: This cmdlet can take many hours to run on large tenants.
 
 ## Syntax
-
-### Download Permissions Table Data (Default)
-
-```powershell
-Export-MsIdAppConsentGrantReport [-ReportOutputType <string>] [-ExcelWorkbookPath <string>] [-PermissionsTableCsvPath <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
 
 ### Excel Workbook Output 
 
 ```powershell
-Export-MsIdAppConsentGrantReport [-ReportOutputType <string>] [-ExcelWorkbookPath <string>] [-PermissionsTableCsvPath <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Export-MsIdAppConsentGrantReport [-ReportOutputType <string>] [-ExcelWorkbookPath <string>] [-PermissionsTableCsvPath <string>] [<CommonParameters>]
 ```
 
 ## Description
@@ -32,11 +27,9 @@ This cmdlet requires the `ImportExcel` module to be installed if you use the `-R
 
 ```powershell
 Install-Module ImportExcel
-```
-
 PS > Connect-MgGragh -Scopes Application.Read.All
-
 PS > Export-MsIdAppConsentGrantReport -ReportOutputType ExcelWorkbook -ExcelWorkbookPath .\report.xlsx
+```
 
 Output a report in Excel format
 
@@ -85,36 +78,6 @@ Required: false
 Default value: None
 Accept pipeline input: false
 Accept wildcard characters: false
-```
-
-### -WhatIf
-
-    
-
-```yaml
-Type: SwitchParameter
-Required: false
-Default value: None
-Accept pipeline input: false
-Accept wildcard characters: false
-```
-
-### -Confirm
-
-    
-
-```yaml
-Type: SwitchParameter
-Required: false
-Default value: None
-Accept pipeline input: false
-Accept wildcard characters: false
-```
-
-## Outputs
-
-```
-System.String
 ```
 
 
