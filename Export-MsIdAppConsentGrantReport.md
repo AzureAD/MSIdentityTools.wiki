@@ -61,7 +61,7 @@ Return the resuls as hashtable for processing or exporting to other formats like
 Export-MsIdAppConsentGrantReport -ExcelWorkbookPath .\report.xlsx -ThrottleLimit 5
 ```
 
-Increase the throttle limit to speed things up or reduce if you are getting throttling errors. Default is 10
+Increase the throttle limit to speed things up or reduce if you are getting throttling errors. Default is 20
 
 ## Parameters
 
@@ -104,12 +104,12 @@ Accept wildcard characters: false
 
 ### -ThrottleLimit
 
-    The number of parallel threads to use when calling the Microsoft Graph API. Default is 10.
+    The number of parallel threads to use when calling the Microsoft Graph API. Default is 20.
 
 ```yaml
 Type: Int32
 Required: false
-Default value: 10
+Default value: 20
 Accept pipeline input: false
 Accept wildcard characters: false
 ```
