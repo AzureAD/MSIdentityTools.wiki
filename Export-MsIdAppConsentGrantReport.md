@@ -14,13 +14,13 @@ NOTE: This cmdlet can take many hours to run on large tenants.
 ### Excel 
 
 ```powershell
-Export-MsIdAppConsentGrantReport [-ExcelWorkbookPath] <string> [-ReportOutputType <string>] [-PermissionsTableCsvPath <string>] [<CommonParameters>]
+Export-MsIdAppConsentGrantReport [-ExcelWorkbookPath] <string> [[-ReportOutputType] <string>] [-PermissionsTableCsvPath <string>] [-ThrottleLimit <int>] [<CommonParameters>]
 ```
 
 ### PowerShell 
 
 ```powershell
-Export-MsIdAppConsentGrantReport [-ReportOutputType] <string> [-PermissionsTableCsvPath <string>] [<CommonParameters>]
+Export-MsIdAppConsentGrantReport [[-ReportOutputType] <string>] [-PermissionsTableCsvPath <string>] [-ThrottleLimit <int>] [<CommonParameters>]
 ```
 
 ## Description
@@ -33,7 +33,7 @@ This cmdlet requires the `ImportExcel` module to be installed if you use the `-R
 
 ```powershell
 Install-Module ImportExcel
-PS > Connect-MgGragh -Scopes Application.Read.All
+PS > Connect-MgGragh -Scopes Directory.Read.All
 PS > Export-MsIdAppConsentGrantReport -ReportOutputType ExcelWorkbook -ExcelWorkbookPath .\report.xlsx
 ```
 
@@ -46,6 +46,22 @@ Export-MsIdAppConsentGrantReport -ReportOutputType ExcelWorkbook -ExcelWorkbookP
 ```
 
 Output a report in Excel format and specify a local path for a customized CSV containing consent privilege categorizations
+
+### Example 3
+
+```powershell
+$appConsent = Export-MsIdAppConsentGrantReport -ReportOutputType PowerShellObjects
+```
+
+Return the resuls as hashtable for processing or exporting to other formats like csv or json.
+
+### Example 4
+
+```powershell
+Export-MsIdAppConsentGrantReport -ExcelWorkbookPath .\report.xlsx -ThrottleLimit 5
+```
+
+Increase the throttle limit to speed things up or reduce if you are getting throttling errors. Default is 10
 
 ## Parameters
 
@@ -82,6 +98,18 @@ If not provided the default table will be downloaded from GitHub https://raw.git
 Type: String
 Required: false
 Default value: None
+Accept pipeline input: false
+Accept wildcard characters: false
+```
+
+### -ThrottleLimit
+
+    The number of parallel threads to use when calling the Microsoft Graph API. Default is 10.
+
+```yaml
+Type: Int32
+Required: false
+Default value: 10
 Accept pipeline input: false
 Accept wildcard characters: false
 ```
