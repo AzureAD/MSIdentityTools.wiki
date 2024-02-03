@@ -11,10 +11,16 @@ NOTE: This cmdlet can take many hours to run on large tenants.
 
 ## Syntax
 
-### Excel Workbook Output 
+### Excel 
 
 ```powershell
-Export-MsIdAppConsentGrantReport [-ReportOutputType <string>] [-ExcelWorkbookPath <string>] [-PermissionsTableCsvPath <string>] [<CommonParameters>]
+Export-MsIdAppConsentGrantReport [-ExcelWorkbookPath] <string> [-ReportOutputType <string>] [-PermissionsTableCsvPath <string>] [<CommonParameters>]
+```
+
+### PowerShell 
+
+```powershell
+Export-MsIdAppConsentGrantReport [-ReportOutputType] <string> [-PermissionsTableCsvPath <string>] [<CommonParameters>]
 ```
 
 ## Description
@@ -43,6 +49,18 @@ Output a report in Excel format and specify a local path for a customized CSV co
 
 ## Parameters
 
+### -ExcelWorkbookPath
+
+    Output file location for Excel Workbook
+
+```yaml
+Type: String
+Required: true
+Default value: None
+Accept pipeline input: false
+Accept wildcard characters: false
+```
+
 ### -ReportOutputType
 
     Output type for the report.
@@ -51,18 +69,6 @@ Output a report in Excel format and specify a local path for a customized CSV co
 Type: String
 Required: false
 Default value: ExcelWorkbook
-Accept pipeline input: false
-Accept wildcard characters: false
-```
-
-### -ExcelWorkbookPath
-
-    Output file location for Excel Workbook
-
-```yaml
-Type: String
-Required: false
-Default value: None
 Accept pipeline input: false
 Accept wildcard characters: false
 ```
